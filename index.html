@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Capital Air Conditioning | Air Conditioning Installation, Servicing &amp; Repairs</title>
+<title>Capital AC | Air Conditioning Installation, Servicing &amp; Repairs</title>
 <meta name="description" content="Air conditioning installation, servicing and repairs covering all of London, based in North London: Finchley, Camden, Islington, Westminster, Barnet, Whetstone, Mill Hill, Muswell Hill, Highgate, Hampstead, Southgate, Wood Green, Tottenham, Enfield and nearby. F-gas Category 1 certified. Free quotes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
@@ -22,9 +22,12 @@
   .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;color:var(--navy);text-decoration:none}
   .logo svg{width:32px;height:32px}
   .logo span{color:var(--blue)}
+  .logotext{display:flex;flex-direction:column;line-height:1.05}
+  .logotext small{font-size:.62rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:2px}
   nav a{margin-left:22px;text-decoration:none;font-weight:600;color:var(--muted)}
   nav a:hover{color:var(--blue)}
-  .call{background:var(--blue);color:#fff!important;padding:10px 18px;border-radius:8px}
+  .call{background:var(--blue);color:#fff!important;padding:10px 18px;border-radius:8px;white-space:nowrap}
+  @media(max-width:420px){.call{padding:9px 12px;font-size:.85rem}.logo{font-size:1.1rem}.logo svg{width:26px;height:26px}}
   @media(max-width:760px){nav a:not(.call){display:none}}
 
   /* Hero */
@@ -73,7 +76,7 @@
   <div class="wrap bar">
     <a href="#" class="logo">
       <svg viewBox="0 0 24 24" fill="none" stroke="#1d7fb8" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1L19.1 4.9"/><circle cx="12" cy="12" r="3" fill="#e8f4fa"/></svg>
-      Capital Air <span>Conditioning</span>
+      <div class="logotext"><div>Capital <span>AC</span></div><small>Air Conditioning</small></div>
     </a>
     <nav>
       <a href="#services">Services</a>
@@ -196,7 +199,7 @@
 </section>
 
 <footer>
-  <div class="wrap">© 2026 Capital Air Conditioning · Air conditioning installation, servicing &amp; repairs · Based in Totteridge, North London</div>
+  <div class="wrap">© 2026 Capital AC · Air conditioning installation, servicing &amp; repairs · Based in Totteridge, North London</div>
 </footer>
 
 </body>
