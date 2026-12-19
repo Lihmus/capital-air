@@ -31,8 +31,10 @@
   @media(max-width:760px){nav a:not(.call){display:none}}
 
   /* Hero */
-  .hero{background:linear-gradient(135deg,var(--navy),#16507a);color:#fff;padding:90px 0 80px}
-  .hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+  .hero{position:relative;color:#fff;padding:110px 0 100px;background-color:var(--navy);background-image:linear-gradient(90deg,rgba(13,42,63,.88) 0%,rgba(13,42,63,.6) 50%,rgba(13,42,63,.15) 100%),url("https://images.unsplash.com/photo-1763263385303-d3b8c4a9bff8?w=2000&auto=format&fit=crop&q=80");background-size:cover;background-position:center right}
+  .hero .credit{position:absolute;right:12px;bottom:8px;font-size:.7rem;color:rgba(255,255,255,.7)}
+  @media(max-width:860px){.hero{background-image:linear-gradient(180deg,rgba(13,42,63,.85),rgba(13,42,63,.7)),url("https://images.unsplash.com/photo-1763263385303-d3b8c4a9bff8?w=1000&auto=format&fit=crop&q=80")}}
+  .hero-grid{display:block;max-width:640px}
   .hero-art{width:100%;height:auto;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
   @media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero{padding:60px 0}}
   .hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;max-width:700px}
@@ -104,6 +106,7 @@
 </header>
 
 <div class="hero">
+  <span class="credit">Photo: Unsplash</span>
   <div class="wrap hero-grid">
    <div>
     <h1>Stay cool in summer, warm in winter.</h1>
@@ -120,74 +123,9 @@
       <div>Free survey &amp; fixed quote</div>
     </div>
    </div>
-    <svg class="hero-art" viewBox="0 0 520 400" role="img" aria-label="Bright living room with a wall-mounted air conditioning unit">
-      <defs>
-        <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f1ec"/><stop offset="1" stop-color="#e9e3da"/></linearGradient>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f7"/><stop offset="1" stop-color="#e6f5fc"/></linearGradient>
-        <linearGradient id="unit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4eaef"/></linearGradient>
-        <linearGradient id="sofa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f7f96"/><stop offset="1" stop-color="#4a6679"/></linearGradient>
-        <clipPath id="r"><rect width="520" height="400" rx="22"/></clipPath>
-      </defs>
-      <g clip-path="url(#r)">
-        <rect width="520" height="400" fill="url(#wall)"/>
-        <rect y="318" width="520" height="82" fill="#c9a882"/>
-        <rect y="318" width="520" height="6" fill="#b8946c"/>
-        <!-- window -->
-        <rect x="318" y="118" width="150" height="150" rx="6" fill="#fff"/>
-        <rect x="326" y="126" width="134" height="134" rx="3" fill="url(#sky)"/>
-        <path d="M326 228c30-22 52-6 74-20s40-10 60 2v50H326z" fill="#9fd1a8"/>
-        <circle cx="430" cy="156" r="14" fill="#fff6cf"/>
-        <rect x="391" y="126" width="4" height="134" fill="#fff"/>
-        <rect x="326" y="191" width="134" height="4" fill="#fff"/>
-        <!-- picture frame -->
-        <rect x="70" y="150" width="90" height="66" rx="4" fill="#fff" stroke="#d8cfc3" stroke-width="3"/>
-        <path d="M80 206l22-26 16 16 12-12 20 22z" fill="#a9c7d8"/>
-        <!-- AC unit -->
-        <g>
-          <rect x="120" y="44" width="250" height="66" rx="16" fill="url(#unit)" stroke="#d6dee5" stroke-width="2"/>
-          <rect x="136" y="88" width="218" height="10" rx="5" fill="#cfd9e1"/>
-          <rect x="140" y="91" width="210" height="4" rx="2" fill="#9fb3c2"/>
-          <circle cx="345" cy="62" r="4" fill="#3fb6e8"/>
-          <rect x="300" y="58" width="32" height="8" rx="4" fill="#eef2f5"/>
-        </g>
-        <!-- cool air -->
-        <g fill="none" stroke="#7fd0f2" stroke-width="4" stroke-linecap="round" opacity=".85">
-          <path d="M170 118c-6 18 6 30 0 48"/>
-          <path d="M220 120c-6 22 6 34 0 56"/>
-          <path d="M270 120c-6 22 6 34 0 56"/>
-          <path d="M320 118c-6 18 6 30 0 48"/>
-        </g>
-        <!-- sofa -->
-        <rect x="40" y="248" width="250" height="62" rx="18" fill="url(#sofa)"/>
-        <rect x="56" y="226" width="218" height="46" rx="16" fill="#6b8ca3"/>
-        <rect x="30" y="250" width="34" height="62" rx="14" fill="#557286"/>
-        <rect x="266" y="250" width="34" height="62" rx="14" fill="#557286"/>
-        <rect x="74" y="236" width="56" height="40" rx="12" fill="#f2c46d"/>
-        <rect x="196" y="236" width="56" height="40" rx="12" fill="#eef2f5"/>
-        <rect x="60" y="310" width="8" height="12" fill="#3b4f5e"/><rect x="262" y="310" width="8" height="12" fill="#3b4f5e"/>
-        <!-- plant -->
-        <path d="M478 318h-40l6-40h28z" fill="#e8dccb"/>
-        <g fill="#5fa877"><ellipse cx="448" cy="262" rx="10" ry="26" transform="rotate(-24 448 262)"/><ellipse cx="468" cy="258" rx="10" ry="28" transform="rotate(18 468 258)"/><ellipse cx="458" cy="248" rx="9" ry="30"/></g>
-        <!-- rug -->
-        <ellipse cx="190" cy="356" rx="170" ry="22" fill="#e9dfd1"/>
-      </g>
-    </svg>
+    
   </div>
 </div>
-
-<section class="panorama" aria-label="Beat the summer heat">
-  <div class="wrap">
-    <div class="heat">
-      <img src="https://images.unsplash.com/photo-1763263385303-d3b8c4a9bff8?w=1600&h=640&fit=crop&crop=entropy&auto=format&q=80" alt="Bright summer sun shining through trees onto a house" loading="lazy" width="1600" height="640">
-      <div class="heat-text">
-        <h2>Beat the summer heat.</h2>
-        <p>London summers keep getting hotter. We'll keep your home cool and comfortable, all year round.</p>
-        <a href="tel:07903923302" class="btn btn-white">Get a free quote</a>
-      </div>
-      <span class="credit">Photo: Unsplash</span>
-    </div>
-  </div>
-</section>
 
 <section id="services">
   <div class="wrap">
