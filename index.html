@@ -76,10 +76,13 @@
 
   .mail{display:block;color:#c9dbe7;font-weight:600;margin:-12px 0 24px;text-decoration:none}
   .panorama{padding:56px 0 0}
-  .pano-fig{margin:0}
-  .pano-art{width:100%;height:auto;aspect-ratio:5/2;object-fit:cover;border-radius:24px;display:block;box-shadow:0 14px 40px rgba(13,42,63,.18);background:#cfd9e1}
-  .pano-fig figcaption{font-size:.75rem;color:var(--muted);text-align:right;margin-top:6px}
-  @media(max-width:600px){.pano-art{aspect-ratio:4/3}}
+  .heat{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 14px 40px rgba(13,42,63,.18);background:#c9a66b}
+  .heat img{width:100%;display:block;aspect-ratio:5/2;object-fit:cover}
+  .heat-text{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:48px;color:#fff;background:linear-gradient(90deg,rgba(13,42,63,.8),rgba(13,42,63,.15) 70%)}
+  .heat-text h2{color:#fff;font-size:clamp(1.6rem,4vw,2.6rem);margin:0 0 10px}
+  .heat-text p{max-width:440px;margin:0 0 22px;opacity:.95}
+  .heat .credit{position:absolute;right:12px;bottom:8px;font-size:.7rem;color:rgba(255,255,255,.75)}
+  @media(max-width:600px){.heat img{aspect-ratio:3/4}.heat-text{padding:28px;justify-content:flex-end;background:linear-gradient(0deg,rgba(13,42,63,.85),rgba(13,42,63,.1) 75%)}}
   footer{background:#081c2a;color:#8fa6b6;padding:26px 0;font-size:.9rem;text-align:center}
 </style>
 </head>
@@ -172,12 +175,17 @@
   </div>
 </div>
 
-<section class="panorama" aria-label="Outdoor air conditioning unit on a sunny day">
+<section class="panorama" aria-label="Beat the summer heat">
   <div class="wrap">
-    <figure class="pano-fig">
-      <img class="pano-art" src="https://images.unsplash.com/photo-1718203862467-c33159fdc504?w=1600&h=640&fit=crop&crop=entropy&auto=format&q=80" alt="Outdoor air conditioning unit fixed outside a house, in the afternoon sun" loading="lazy" width="1600" height="640">
-      <figcaption>Photo: Unsplash</figcaption>
-    </figure>
+    <div class="heat">
+      <img src="https://images.unsplash.com/photo-1763263385303-d3b8c4a9bff8?w=1600&h=640&fit=crop&crop=entropy&auto=format&q=80" alt="Bright summer sun shining through trees onto a house" loading="lazy" width="1600" height="640">
+      <div class="heat-text">
+        <h2>Beat the summer heat.</h2>
+        <p>London summers keep getting hotter. We'll keep your home cool and comfortable, all year round.</p>
+        <a href="tel:07903923302" class="btn btn-white">Get a free quote</a>
+      </div>
+      <span class="credit">Photo: Unsplash</span>
+    </div>
   </div>
 </section>
 
