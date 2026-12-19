@@ -34,7 +34,8 @@
   .hero{position:relative;color:#fff;padding:110px 0 100px;background-color:var(--navy);background-image:linear-gradient(90deg,rgba(13,42,63,.88) 0%,rgba(13,42,63,.6) 50%,rgba(13,42,63,.15) 100%),url("https://images.unsplash.com/photo-1763263385303-d3b8c4a9bff8?w=2000&auto=format&fit=crop&q=80");background-size:cover;background-position:center right}
   .hero .credit{position:absolute;right:12px;bottom:8px;font-size:.7rem;color:rgba(255,255,255,.7)}
   @media(max-width:860px){.hero{background-image:linear-gradient(180deg,rgba(13,42,63,.85),rgba(13,42,63,.7)),url("https://images.unsplash.com/photo-1763263385303-d3b8c4a9bff8?w=1000&auto=format&fit=crop&q=80")}}
-  .hero-grid{display:block;max-width:640px}
+  .hero-grid{display:block}
+  .hero-grid>div{max-width:640px}
   .hero-art{width:100%;height:auto;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
   @media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero{padding:60px 0}}
   .hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;max-width:700px}
@@ -110,7 +111,7 @@
   <div class="wrap hero-grid">
    <div>
     <h1>Stay cool in summer, warm in winter.</h1>
-    <p>Air conditioning installation, servicing and repairs for homes and small businesses across London. Honest advice, tidy work and a fixed price before we start.</p>
+    <p>Air conditioning installation, servicing and repairs for homes and small businesses across London. Honest advice, tidy work, a fixed price before we start and guaranteed workmanship.</p>
     <div class="btns">
       <a href="tel:07903923302" class="btn btn-white">Call for a quote</a>
       <a href="https://wa.me/447903923302?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20air%20conditioning" class="btn btn-wa">WhatsApp us</a>
